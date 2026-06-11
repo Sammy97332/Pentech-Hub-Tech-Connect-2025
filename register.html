@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register — Tech Connect 2025 | Pentech Hub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Pentech Hub<span class="accent">Tech Connect 2025</span></a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="speakers.html">Speakers</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="register.html" class="active">Register</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-heading">
+      <h1>Register Your Interest</h1>
+      <p class="lead">Fields marked <em>*</em> are required.</p>
+    </div>
+
+    <div class="content-section" style="max-width:720px;">
+      <form id="regForm" class="form" novalidate>
+        <div class="form-grid">
+
+          <label>
+            Full Name <span class="req">*</span>
+            <input type="text" name="name" id="name" required placeholder="e.g. Kojo Atsisco" />
+          </label>
+
+          <label>
+            Email Address <span class="req">*</span>
+            <input type="email" name="email" id="email" required placeholder="you@example.com" />
+          </label>
+
+          <label>
+            Institution / Organization <span class="req">*</span>
+            <input type="text" name="org" id="org" required placeholder="e.g. Pentecost University" />
+          </label>
+
+          <label>
+            Interest Area <span class="req">*</span>
+            <select name="interest" id="interest" required>
+              <option value="">-- Select --</option>
+              <option>Artificial Intelligence</option>
+              <option>Web Technologies</option>
+              <option>Cybersecurity</option>
+              <option>Data Science</option>
+              <option>Digital Transformation</option>
+            </select>
+          </label>
+
+          <fieldset class="attendance full">
+            <legend>Attendance Type <span class="req">*</span></legend>
+            <label><input type="radio" name="attendance" value="Physical" required /> Physical</label>
+            <label><input type="radio" name="attendance" value="Virtual" /> Virtual</label>
+          </fieldset>
+
+          <label class="full">
+            Additional Comments
+            <textarea name="comments" id="comments" rows="4" placeholder="Any access needs, questions, or topics of interest"></textarea>
+          </label>
+
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Submit Registration</button>
+          <button type="reset" class="btn">Reset</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>&copy; <span class="year"></span> Pentech Hub — Tech Connect 2025</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>
